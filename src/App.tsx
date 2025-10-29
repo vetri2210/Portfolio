@@ -1,18 +1,5 @@
 import React from 'react'
 
-function Avatar({ src, initials }: { src: string; initials: string }) {
-  const [error, setError] = React.useState(false)
-  return (
-    <div className="avatar">
-      {!error ? (
-        <img src={src} alt="Profile" onError={() => setError(true)} />
-      ) : (
-        <span>{initials}</span>
-      )}
-    </div>
-  )
-}
-
 function Section({ title, children, className }: { title: string; children: React.ReactNode; className?: string }) {
   return (
     <section className={`section ${className ?? ''}`}>
